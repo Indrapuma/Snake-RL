@@ -1,0 +1,8 @@
+{
+  "games_completed": 2,
+  "best_score": 0,
+  "mean_score": 0.0,
+  "checkpoint_path": "artifacts\\test_plots\\best_model.pth",
+  "metrics_path": "artifacts\\test_plots\\inference_metrics.csv",
+  "plot_path": "artifacts\\test_plots\\inference_metrics.png"
+}

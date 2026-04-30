@@ -1,0 +1,16 @@
+{
+  "episodes_completed": 200,
+  "best_score": 40,
+  "mean_score": 10.175,
+  "training_fps": 240,
+  "demo_fps": 12,
+  "step_penalty": -0.05,
+  "gamma": 0.9,
+  "learning_rate": 0.001,
+  "memory_size": 100000,
+  "batch_size": 1000,
+  "best_model_path": "artifacts\\best_model.pth",
+  "final_model_path": "artifacts\\final_model.pth",
+  "metrics_path": "artifacts\\training_metrics.csv",
+  "plot_path": "artifacts\\training_metrics.png"
+}
